@@ -1,4 +1,4 @@
---
+`--
 -- Estrutura da tabela `tbPermissoes`
 --
 
@@ -15,4 +15,4 @@ CREATE TABLE IF NOT EXISTS `tbPermissoes` (
 INSERT INTO `tbPermissoes` (`id`, `nome`) VALUES
 (1, 'Usuário'),
 (2, 'Tarifador'),
-(3, 'Administrador');
+(3, 'Administrador');`
